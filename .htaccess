@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# se não for arquivo real
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# se não for diretório real
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# enviar tudo para index.php
+RewriteRule ^ index.php [QSA,L]
